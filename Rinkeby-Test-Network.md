@@ -13,7 +13,7 @@ Ink Protocol is deployed to the [Rinkeby Test Network](https://rinkeby.etherscan
   </tr>
   <tr>
     <td><b>ERC20 Name</b></td>
-    <td>Ink Protocol (TestNet)</td>
+    <td>Ink Protocol (Testnet)</td>
   </tr>
   <tr>
     <td><b>ERC20 Symbol</b></td>
