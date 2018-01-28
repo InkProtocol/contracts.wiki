@@ -9,7 +9,7 @@ Ink Protocol is deployed to the [Rinkeby Test Network](https://rinkeby.etherscan
   </tr>
   <tr>
     <td><b>Address</b></td>
-    <td><a href="https://rinkeby.etherscan.io/address/0xc9e81c6E3eE959443719F1f4d37Ba3B6C16c0654">0xc9e81c6E3eE959443719F1f4d37Ba3B6C16c0654</a></td>
+    <td><a href="https://rinkeby.etherscan.io/address/0x01acb24bafe64af21aab64776844c4e3035bb376" target="_blank">0x01aCB24bafE64af21AAb64776844c4E3035BB376</a></td>
   </tr>
   <tr>
     <td><b>ERC20 Name</b></td>
@@ -21,11 +21,11 @@ Ink Protocol is deployed to the [Rinkeby Test Network](https://rinkeby.etherscan
   </tr>
   <tr>
     <td></td>
-    <td><a href="https://rinkeby.etherscan.io/address/0xc9e81c6E3eE959443719F1f4d37Ba3B6C16c0654#code">Source Code</a></td>
+    <td><a href="https://rinkeby.etherscan.io/address/0x01acb24bafe64af21aab64776844c4e3035bb376#code">Source Code</a></td>
   </tr>
   <tr>
     <td></td>
-    <td><a href="https://rinkeby.etherscan.io/api?module=contract&action=getabi&address=0xc9e81c6E3eE959443719F1f4d37Ba3B6C16c0654">Contract ABI</a></td>
+    <td><a href="https://rinkeby.etherscan.io/api?module=contract&action=getabi&address=0x01acb24bafe64af21aab64776844c4e3035bb376">Contract ABI</a></td>
   </tr>
 </table>
 
