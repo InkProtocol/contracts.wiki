@@ -5,7 +5,7 @@ Ink Protocol is deployed to the [Rinkeby Test Network](https://rinkeby.etherscan
 <table align="center">
   <tr>
     <td><b>Name</b></td>
-    <td>TestNetInk</td>
+    <td>TestnetInkProtocol</td>
   </tr>
   <tr>
     <td><b>Address</b></td>
